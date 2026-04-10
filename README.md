@@ -4,7 +4,9 @@
 
 Este lab esta pensado para estudiar el libro.
 
-*![Hacking with Python The Ultimate](images/portada.jpg "Hacking with Python The Ultimate")**
+<p align="center">
+  <img src="images/portada.jpg" alt="Hacking with Python The Ultimate" width="300"/>
+</p>
 
 ## Modo de uso.
 

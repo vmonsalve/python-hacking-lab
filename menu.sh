@@ -1,5 +1,23 @@
 #!/bin/bash
 
+function preparar_workspace() {
+    echo "[+] Preparando permisos del workspace..."
+
+    mkdir -p workspace/victim/logs/apache2
+    mkdir -p workspace/victim/ftp
+
+    touch workspace/victim/logs/auth.log
+    touch workspace/victim/logs/vsftpd.log
+    touch workspace/victim/logs/apache2/access.log
+    touch workspace/victim/logs/apache2/error.log
+
+    chmod -R 755 workspace
+    chmod 666 workspace/victim/logs/*.log
+    chmod 666 workspace/victim/logs/apache2/*.log
+
+    echo "[+] Workspace listo."
+}
+
 function levantar_laboratorio() {
     echo "[+] Verificando estado de Docker..."
 
@@ -23,6 +41,8 @@ function levantar_laboratorio() {
     else
         echo "[+] Docker ya está corriendo."
     fi
+
+    preparar_workspace
 
     echo "[+] Levantando el laboratorio..."
     docker compose -f lab/docker-compose.yml up --build
