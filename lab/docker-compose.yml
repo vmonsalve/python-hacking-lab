@@ -1,0 +1,38 @@
+services:
+  attacker:
+    build: ./attacker
+    container_name: attacker
+    tty: true
+    stdin_open: true
+    volumes:
+      - ../tools:/tools
+      - ../workspace/attacker:/workspace
+    networks:
+      - hackinglab
+      - internet
+
+  victim:
+    build: ./victim
+    container_name: victim
+    tty: true
+    stdin_open: true
+    volumes:
+      - ../workspace/victim:/workspace
+      - ../workspace/victim/logs/apache2:/var/log/apache2
+      - ../workspace/victim/logs/vsftpd.log:/var/log/vsftpd.log
+      - ../workspace/victim/logs/auth.log:/var/log/auth.log
+      - ../workspace/victim/ftp:/var/ftp
+    ports:
+      - "8080:80"
+      - "2222:22"
+      - "2121:21"
+    networks:
+      - hackinglab
+
+networks:
+  hackinglab:
+    driver: bridge
+    internal: true
+
+  internet:
+    driver: bridge

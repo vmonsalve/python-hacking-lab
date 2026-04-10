@@ -1,0 +1,15 @@
+Apr  9 01:56:03 c488b8644e43 rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Apr  9 01:56:03 c488b8644e43 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="15" x-info="https://www.rsyslog.com"] start
+Apr  9 01:56:03 c488b8644e43 rsyslogd: error during config processing: omfile: chown for file '/var/log/syslog' failed: Permission denied [v8.2102.0 try https://www.rsyslog.com/e/2207 ]
+Apr  9 01:56:03 c488b8644e43 rsyslogd: error during config processing: omfile: chown for file '/var/log/user.log' failed: Permission denied [v8.2102.0 try https://www.rsyslog.com/e/2207 ]
+Apr  9 01:56:03 c488b8644e43 rsyslogd: error during config processing: omfile: chown for file '/var/log/messages' failed: Permission denied [v8.2102.0 try https://www.rsyslog.com/e/2207 ]
+Apr  9 01:56:03 c488b8644e43 rsyslogd: error during config processing: omfile: chown for file '/var/log/auth.log' failed: Permission denied [v8.2102.0 try https://www.rsyslog.com/e/2207 ]
+Apr  9 02:11:45 4608b34e2ab2 rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Apr  9 02:11:45 4608b34e2ab2 rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Apr  9 02:11:45 4608b34e2ab2 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="15" x-info="https://www.rsyslog.com"] start
+Apr  9 23:24:11 1cc2d01da7a2 rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Apr  9 23:24:11 1cc2d01da7a2 rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Apr  9 23:24:11 1cc2d01da7a2 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="14" x-info="https://www.rsyslog.com"] start
+Apr  9 23:51:27 3d7268213561 rsyslogd: imklog: cannot open kernel log (/proc/kmsg): Operation not permitted.
+Apr  9 23:51:27 3d7268213561 rsyslogd: activation of module imklog failed [v8.2102.0 try https://www.rsyslog.com/e/2145 ]
+Apr  9 23:51:27 3d7268213561 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="15" x-info="https://www.rsyslog.com"] start

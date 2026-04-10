@@ -1,0 +1,3 @@
+Apr  9 02:11:45 4608b34e2ab2 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="15" x-info="https://www.rsyslog.com"] start
+Apr  9 23:24:11 1cc2d01da7a2 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="14" x-info="https://www.rsyslog.com"] start
+Apr  9 23:51:27 3d7268213561 rsyslogd: [origin software="rsyslogd" swVersion="8.2102.0" x-pid="15" x-info="https://www.rsyslog.com"] start

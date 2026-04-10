@@ -1,0 +1,42 @@
+# -----------------------------
+# Proyecto
+# -----------------------------
+documentacion/
+fuentes/
+
+# -----------------------------
+# Workspace
+# -----------------------------
+workspace/*
+
+!workspace/attacker/
+!workspace/attacker/*.py
+
+!workspace/victim/
+!workspace/victim/logs/
+!workspace/victim/logs/**/*.log
+!workspace/victim/ftp/
+
+!workspace/**/.gitkeep
+
+# -----------------------------
+# Logs (opcional)
+# -----------------------------
+workspace/victim/logs/*.log
+workspace/victim/logs/apache2/*.log
+
+# -----------------------------
+# Sistema
+# -----------------------------
+.DS_Store
+
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.pyc
+
+# -----------------------------
+# Editor
+# -----------------------------
+.vscode/
